@@ -296,11 +296,37 @@ main .blk{padding-inline:0}
 .hr.in .s1{animation-delay:2.5s,3.3s}.hr.in .s2{animation-delay:2.8s,3.6s}.hr.in .s3{animation-delay:3.1s,3.9s}
 @keyframes pop{from{opacity:0;transform:scale(.4) translateY(20px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.pname,.stk{opacity:1!important;transform:none!important;filter:none!important}}
+/* side menu */
+.menu{position:fixed;inset:0 0 0 auto;width:min(560px,50vw);z-index:45;background:var(--card);color:var(--ink);display:flex;flex-direction:column;justify-content:flex-start;gap:0;padding:20px clamp(20px,3vw,40px) 28px;clip-path:none;transform:translateX(100%);transition:transform .6s cubic-bezier(.7,0,.2,1),visibility .6s;border-radius:28px 0 0 28px;box-shadow:-30px 0 60px -30px rgba(30,15,10,.35);visibility:hidden}
+.menu[hidden]{display:flex}
+.menu.open{transform:none;visibility:visible;clip-path:none}
+.scrim{position:fixed;inset:0;z-index:44;background:rgba(26,23,22,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .5s;pointer-events:none}
+.scrim[hidden]{display:block}.scrim.on{opacity:1;pointer-events:auto}
+.mhead{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.mhead .mono{color:var(--mut)}
+.mclose{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);font-size:26px;line-height:1;transition:.2s}.mclose:hover{background:var(--ink);color:var(--bg);transform:rotate(90deg)}
+.mlist{list-style:none;margin-top:12px}
+.mlist li{border-bottom:1px solid var(--line)}
+.menu .mlist a{display:grid;grid-template-columns:44px 1fr auto;align-items:baseline;gap:12px;padding:20px 4px;font-size:clamp(24px,2.2vw,34px);font-weight:500;letter-spacing:-.03em;line-height:1.1;text-decoration:none;opacity:0;transform:translateX(30px);transition:opacity .5s,transform .5s,color .2s,padding .3s}
+.menu.open .mlist a{opacity:1;transform:none}
+.menu .mlist li:nth-child(1) a{transition-delay:.15s}.menu .mlist li:nth-child(2) a{transition-delay:.2s}.menu .mlist li:nth-child(3) a{transition-delay:.25s}.menu .mlist li:nth-child(4) a{transition-delay:.3s}.menu .mlist li:nth-child(5) a{transition-delay:.35s}
+.mn{font:13px 'JetBrains Mono',monospace;color:var(--acc);letter-spacing:0}
+.mlist i{font-style:normal;font-size:.7em;opacity:0;transform:translateX(-8px);transition:.25s}
+.menu .mlist a:hover{color:var(--acc);padding-left:12px}.mlist a:hover i{opacity:1;transform:none}
+.mfoot{margin-top:auto;display:flex;flex-direction:column;gap:18px;padding-top:24px}
+.mfoot .btn{align-self:flex-start}
+.mlinks{display:flex;flex-wrap:wrap;gap:10px 22px}
+.menu .mlinks a{font:13px 'JetBrains Mono',monospace;text-transform:uppercase;text-decoration:none;opacity:1;transform:none;color:var(--ink)}
+.menu .mlinks a:hover{color:var(--acc)}
+.menu .mono{margin-top:0}
+.top{z-index:40}
+@media(max-width:900px){.menu{width:min(440px,86vw)}}
+.menu .mfoot .btn{font-size:16px;letter-spacing:0;line-height:1;opacity:1;transform:none;color:var(--bg)}.menu .mfoot .btn:hover{color:var(--bg)}
 </style></head><body>
 <header class=top><a href="#top" class=logo>ИГНАТОВА<span class=dot>.</span></a>
 <div class=tc><a href="https://t.me/numashka" target=_blank rel=noopener>Telegram</a><a href="https://wa.me/79162269480" target=_blank rel=noopener>WhatsApp</a><a href="mailto:mari.ignatova.05@inbox.ru">Почта</a></div>
 <button class=mb id=mb aria-expanded=false aria-controls=menu>( Меню )</button></header>
-<nav class=menu id=menu hidden><a href="#works">Портфолио</a><a href="#about">Обо мне</a><a href="#prices">Услуги и цены</a><a href="#process">Процесс</a><a href="#contacts">Контакты</a><p class=mono>Telegram @numashka · WhatsApp +7 916 226‑94‑80 · mari.ignatova.05@inbox.ru</p></nav>
+<div class=scrim id=scrim hidden></div><nav class=menu id=menu hidden aria-label="Меню"><div class=mhead><span class=mono>Меню</span><button class=mclose id=mclose aria-label="Закрыть меню">×</button></div><ol class=mlist><li><a href="#works"><span class=mn>01</span><span class=mt>Портфолио</span><i>→</i></a></li><li><a href="#about"><span class=mn>02</span><span class=mt>Обо мне</span><i>→</i></a></li><li><a href="#prices"><span class=mn>03</span><span class=mt>Услуги и цены</span><i>→</i></a></li><li><a href="#process"><span class=mn>04</span><span class=mt>Как я работаю</span><i>→</i></a></li><li><a href="#contacts"><span class=mn>05</span><span class=mt>Контакты</span><i>→</i></a></li></ol><div class=mfoot><a class=btn href="#contacts">Обсудить проект <i>→</i></a><div class=mlinks><a href="https://t.me/numashka" target=_blank rel=noopener>Telegram</a><a href="https://wa.me/79162269480" target=_blank rel=noopener>WhatsApp</a><a href="https://pin.it/3boJqgMFl" target=_blank rel=noopener>Pinterest</a><a href="mailto:mari.ignatova.05@inbox.ru">Почта</a></div></div></nav>
 <main>
 <section class=hero id=top>
  <div class=hl>
@@ -450,8 +476,10 @@ $$('.facts b').forEach(b=>cio.observe(b));
 /* header + fab */
 const onS=()=>{const y=scrollY;top.classList.toggle('sc',y>20);fab.classList.toggle('on',y>innerHeight*.9&&!modal.classList.contains('open'))};addEventListener('scroll',onS,{passive:true});onS();
 /* menu */
-const setMenu=o=>{menu.classList.toggle('open',o);menu.hidden=false;mb.setAttribute('aria-expanded',o);mb.textContent=o?'( Закрыть )':'( Меню )';top.classList.toggle('inv',o);document.body.classList.toggle('lock',o||modal.classList.contains('open'))};
+const scrim=$('#scrim');
+const setMenu=o=>{menu.hidden=false;scrim.hidden=false;requestAnimationFrame(()=>{menu.classList.toggle('open',o);scrim.classList.toggle('on',o)});mb.setAttribute('aria-expanded',o);mb.textContent=o?'( Закрыть )':'( Меню )';document.body.classList.toggle('lock',o||modal.classList.contains('open'))};
 mb.addEventListener('click',()=>setMenu(!menu.classList.contains('open')));
+$('#mclose').addEventListener('click',()=>setMenu(false));scrim.addEventListener('click',()=>setMenu(false));
 menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
 /* filters */
 $$('.f').forEach(b=>b.addEventListener('click',()=>{$$('.f').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;$$('.card').forEach(c=>{const show=f==='all'||c.dataset.cat===f;c.classList.toggle('gone',!show);if(show){c.classList.remove('in');requestAnimationFrame(()=>c.classList.add('in'))}})}));

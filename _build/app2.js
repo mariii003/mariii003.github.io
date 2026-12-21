@@ -14,8 +14,10 @@ $$('.facts b').forEach(b=>cio.observe(b));
 /* header + fab */
 const onS=()=>{const y=scrollY;top.classList.toggle('sc',y>20);fab.classList.toggle('on',y>innerHeight*.9&&!modal.classList.contains('open'))};addEventListener('scroll',onS,{passive:true});onS();
 /* menu */
-const setMenu=o=>{menu.classList.toggle('open',o);menu.hidden=false;mb.setAttribute('aria-expanded',o);mb.textContent=o?'( Закрыть )':'( Меню )';top.classList.toggle('inv',o);document.body.classList.toggle('lock',o||modal.classList.contains('open'))};
+const scrim=$('#scrim');
+const setMenu=o=>{menu.hidden=false;scrim.hidden=false;requestAnimationFrame(()=>{menu.classList.toggle('open',o);scrim.classList.toggle('on',o)});mb.setAttribute('aria-expanded',o);mb.textContent=o?'( Закрыть )':'( Меню )';document.body.classList.toggle('lock',o||modal.classList.contains('open'))};
 mb.addEventListener('click',()=>setMenu(!menu.classList.contains('open')));
+$('#mclose').addEventListener('click',()=>setMenu(false));scrim.addEventListener('click',()=>setMenu(false));
 menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
 /* filters */
 $$('.f').forEach(b=>b.addEventListener('click',()=>{$$('.f').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;$$('.card').forEach(c=>{const show=f==='all'||c.dataset.cat===f;c.classList.toggle('gone',!show);if(show){c.classList.remove('in');requestAnimationFrame(()=>c.classList.add('in'))}})}));
