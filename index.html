@@ -273,6 +273,29 @@ main .blk{padding-inline:0}
 .hr{align-self:end;min-height:0;height:auto;aspect-ratio:739/900;width:100%;max-height:calc(100svh - 140px);margin-left:auto}
 .panel{inset:26% 0 0 0}.pmono{display:none}
 @media(max-width:1000px){.hr{aspect-ratio:739/900;max-height:none}}
+.hr{aspect-ratio:4/5}
+.cutw{clip-path:inset(-20% -20% 0 -20% round 0 0 32px 32px)}
+.hr .cut{width:auto;height:94%;max-width:none}
+@media(max-width:1000px){.hr{aspect-ratio:4/5}}
+/* hero v3: name visible, figure right, bigger stickers */
+.pname{opacity:1;color:var(--cream);font-size:clamp(40px,4.6vw,80px);position:relative;z-index:0}
+.cutw{justify-content:flex-end;clip-path:inset(-30% -30% 0 -30%)}
+.hr .cut{height:96%;transform:translateX(14%)}
+.hr:not(.in) .cut{transform:translate(14%,8%)}
+.stk{padding:16px 26px;font-size:clamp(18px,1.6vw,26px);letter-spacing:-.01em}
+.s1{left:-5%;top:auto;bottom:36%}.s2{right:auto;left:30%;top:auto;bottom:18%;rotate:-5deg}.s3{left:-2%;bottom:6%}
+@media(max-width:1000px){.hr .cut{transform:translateX(10%)}.s2{left:24%}}
+.pname{font-size:clamp(34px,3.9vw,66px)}
+@media(max-width:640px){.stk{font-size:15px;padding:10px 16px}.s1{left:3%}.hr .cut{transform:translateX(6%)}}
+/* hero animation: name slides out from behind, stickers pop */
+.pname{opacity:.12;transform:translateX(70%);filter:blur(2px)}
+.hr.in .pname{animation:nameIn 1.8s cubic-bezier(.2,.8,.2,1) 1.1s forwards}
+@keyframes nameIn{to{opacity:1;transform:none;filter:none}}
+.stk{opacity:0;animation:none}
+.hr.in .stk{animation:pop .8s cubic-bezier(.3,1.5,.5,1) forwards,float 6s ease-in-out infinite}
+.hr.in .s1{animation-delay:2.5s,3.3s}.hr.in .s2{animation-delay:2.8s,3.6s}.hr.in .s3{animation-delay:3.1s,3.9s}
+@keyframes pop{from{opacity:0;transform:scale(.4) translateY(20px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.pname,.stk{opacity:1!important;transform:none!important;filter:none!important}}
 </style></head><body>
 <header class=top><a href="#top" class=logo>ИГНАТОВА<span class=dot>.</span></a>
 <div class=tc><a href="https://t.me/numashka" target=_blank rel=noopener>Telegram</a><a href="https://wa.me/79162269480" target=_blank rel=noopener>WhatsApp</a><a href="mailto:mari.ignatova.05@inbox.ru">Почта</a></div>
@@ -281,12 +304,12 @@ main .blk{padding-inline:0}
 <main>
 <section class=hero id=top>
  <div class=hl>
-  <div class=status rv><i></i>Открыта к новым проектам</div>
+  <div class="status rv"><i></i>Открыта к новым проектам</div>
   <h1 class=split>Верстаю книги, придумываю бренды и&nbsp;интерфейсы<span class=dot>.</span></h1>
-  <div class=hmeta rv><div><span>Графический и издательский дизайнер</span><span>Москва · работаю удалённо</span></div>
+  <div class="hmeta rv"><div><span>Графический и издательский дизайнер</span><span>Москва · работаю удалённо</span></div>
   <div class=hbtn><a class=btn href="#contacts">Обсудить проект <i>→</i></a><a class="btn ghost" href="#works">Смотреть работы</a></div></div>
  </div>
- <div class=hr rv><div class=panel><span class=pname>Мария<br>Игнатова</span><span class=pmono>[ дизайнер ]</span></div><div class=cutw><img class=cut src="img/me/cut_833c7df9.png" width=730 height=763 alt="Мария Игнатова"></div><span class="stk s1">Книги</span><span class="stk s2">Бренды</span><span class="stk s3">Интерфейсы</span></div>
+ <div class="hr rv"><div class=panel><span class=pname>Мария<br>Игнатова</span><span class=pmono>[ дизайнер ]</span></div><div class=cutw><img class=cut src="img/me/cut_color.png" width=748 height=1400 alt="Мария Игнатова"></div><span class="stk s1">Книги</span><span class="stk s2">Бренды</span><span class="stk s3">Интерфейсы</span></div>
 </section>
 <div class=mq aria-hidden=true><div class=mqi><span>Вёрстка книг</span><b>✦</b><span>Журналы</span><b>✦</b><span>Обложки</span><b>✦</b><span>Фирменный стиль</span><b>✦</b><span>Логотипы</span><b>✦</b><span>Авторские шрифты</span><b>✦</b><span>Плакаты</span><b>✦</b><span>Лендинги</span><b>✦</b><span>Интернет‑магазины</span><b>✦</b><span>Мобильные приложения</span><b>✦</b><span>Презентации</span><b>✦</b><span>Упаковка</span><b>✦</b><span>Вёрстка книг</span><b>✦</b><span>Журналы</span><b>✦</b><span>Обложки</span><b>✦</b><span>Фирменный стиль</span><b>✦</b><span>Логотипы</span><b>✦</b><span>Авторские шрифты</span><b>✦</b><span>Плакаты</span><b>✦</b><span>Лендинги</span><b>✦</b><span>Интернет‑магазины</span><b>✦</b><span>Мобильные приложения</span><b>✦</b><span>Презентации</span><b>✦</b><span>Упаковка</span><b>✦</b></div></div>
 
@@ -297,7 +320,7 @@ main .blk{padding-inline:0}
 </section>
 
 <section id=about class="blk about">
- <div class=ap rv><img src="img/me/about.jpg" width="1100" height="1439" alt="Мария Игнатова" loading="lazy" class=""></div>
+ <div class="ap rv"><img src="img/me/about.jpg" width="1100" height="1439" alt="Мария Игнатова" loading="lazy" class=""></div>
  <div class=at>
   <h2 class=rv>Привет, я&nbsp;Мария<span class=dot>.</span></h2>
   <p class="big rv">Верстаю книги и&nbsp;журналы, придумываю бренды и&nbsp;интерфейсы. Одинаково люблю запах типографии и&nbsp;чистый макет в&nbsp;Figma.</p>
@@ -405,7 +428,7 @@ main .blk{padding-inline:0}
    <div class=rv><dt>Проекты</dt><dd><a href="https://hsedesign.ru/account/numashka" target=_blank rel=noopener>hsedesign.ru/numashka</a></dd></div>
   </dl>
  </div>
- <div class=fimg rv><img src="img/me/contact.jpg" width="1050" height="1400" alt="Мария Игнатова" loading="lazy" class=""></div>
+ <div class="fimg rv"><img src="img/me/contact.jpg" width="1050" height="1400" alt="Мария Игнатова" loading="lazy" class=""></div>
  <div class=fb><span>ИГНАТОВА<span class=dot>.</span> © 2026</span><a href="#top">Наверх ↑</a></div>
 </section>
 <a class=fab id=fab href="https://t.me/numashka" target=_blank rel=noopener>Написать</a>
