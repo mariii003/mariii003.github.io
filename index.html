@@ -257,11 +257,27 @@ figcaption{font:12px 'JetBrains Mono',monospace;text-transform:uppercase;color:v
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.split .w>span{transform:none}html{scroll-behavior:auto}}
 main .blk{padding-inline:0}
+/* hero cutout */
+.hr{display:block;min-height:560px}
+.panel{position:absolute;inset:16% 0 0 0;background:var(--acc);border-radius:32px;overflow:hidden;color:var(--cream);padding:28px}
+.pname{display:block;font-size:clamp(48px,6vw,104px);font-weight:500;letter-spacing:-.055em;line-height:.9;opacity:.16}
+.pmono{position:absolute;right:24px;bottom:22px;font:13px 'JetBrains Mono',monospace;text-transform:uppercase;color:var(--pow)}
+.cutw{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;clip-path:inset(-20% 0 0 0 round 0 0 32px 32px)}
+.cut{width:100%;height:auto;max-height:100%;object-fit:contain;object-position:bottom;filter:contrast(1.05);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.hr:not(.in) .cut{transform:translateY(8%)}
+.stk{position:absolute;z-index:2;padding:12px 18px;border-radius:40px;background:var(--cream);color:var(--acc);font-weight:500;font-size:clamp(14px,1.2vw,18px);box-shadow:0 12px 30px -12px rgba(40,10,10,.45);animation:float 6s ease-in-out infinite}
+.s1{left:-4%;top:30%;rotate:-8deg}.s2{right:-3%;top:44%;rotate:6deg;animation-delay:-2s;background:var(--ink);color:var(--cream)}.s3{left:6%;bottom:10%;rotate:4deg;animation-delay:-4s;background:var(--pow)}
+@media(max-width:1000px){.hr{height:auto;min-height:0;aspect-ratio:739/860}.s1{left:2%}.s2{right:2%}}
+.fbtn .btn.light+.btn.light{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px var(--cream)}
+.hr .cut{border-radius:0;object-fit:contain;height:auto;width:100%}
+.hr{align-self:end;min-height:0;height:auto;aspect-ratio:739/900;width:100%;max-height:calc(100svh - 140px);margin-left:auto}
+.panel{inset:26% 0 0 0}.pmono{display:none}
+@media(max-width:1000px){.hr{aspect-ratio:739/900;max-height:none}}
 </style></head><body>
 <header class=top><a href="#top" class=logo>ИГНАТОВА<span class=dot>.</span></a>
-<div class=tc><a href="https://t.me/numashka" target=_blank rel=noopener>Telegram</a><a href="mailto:mari.ignatova.05@inbox.ru">Почта</a></div>
+<div class=tc><a href="https://t.me/numashka" target=_blank rel=noopener>Telegram</a><a href="https://wa.me/79162269480" target=_blank rel=noopener>WhatsApp</a><a href="mailto:mari.ignatova.05@inbox.ru">Почта</a></div>
 <button class=mb id=mb aria-expanded=false aria-controls=menu>( Меню )</button></header>
-<nav class=menu id=menu hidden><a href="#works">Портфолио</a><a href="#about">Обо мне</a><a href="#prices">Услуги и цены</a><a href="#process">Процесс</a><a href="#contacts">Контакты</a><p class=mono>t.me/numashka · mari.ignatova.05@inbox.ru</p></nav>
+<nav class=menu id=menu hidden><a href="#works">Портфолио</a><a href="#about">Обо мне</a><a href="#prices">Услуги и цены</a><a href="#process">Процесс</a><a href="#contacts">Контакты</a><p class=mono>Telegram @numashka · WhatsApp +7 916 226‑94‑80 · mari.ignatova.05@inbox.ru</p></nav>
 <main>
 <section class=hero id=top>
  <div class=hl>
@@ -270,7 +286,7 @@ main .blk{padding-inline:0}
   <div class=hmeta rv><div><span>Графический и издательский дизайнер</span><span>Москва · работаю удалённо</span></div>
   <div class=hbtn><a class=btn href="#contacts">Обсудить проект <i>→</i></a><a class="btn ghost" href="#works">Смотреть работы</a></div></div>
  </div>
- <div class=hr rv><div class=hp1><img src="img/me/hero.jpg" width="1000" height="1439" alt="Мария Игнатова" loading="lazy" class=""></div><div class=hp2><img src="img/me/night.jpg" width="900" height="836" alt="Мария Игнатова" loading="lazy" class=""></div><div class=hcap>@numashka</div></div>
+ <div class=hr rv><div class=panel><span class=pname>Мария<br>Игнатова</span><span class=pmono>[ дизайнер ]</span></div><div class=cutw><img class=cut src="img/me/cut_833c7df9.png" width=739 height=761 alt="Мария Игнатова"></div><span class="stk s1">Книги</span><span class="stk s2">Бренды</span><span class="stk s3">Интерфейсы</span></div>
 </section>
 <div class=mq aria-hidden=true><div class=mqi><span>Вёрстка книг</span><b>✦</b><span>Журналы</span><b>✦</b><span>Обложки</span><b>✦</b><span>Фирменный стиль</span><b>✦</b><span>Логотипы</span><b>✦</b><span>Авторские шрифты</span><b>✦</b><span>Плакаты</span><b>✦</b><span>Лендинги</span><b>✦</b><span>Интернет‑магазины</span><b>✦</b><span>Мобильные приложения</span><b>✦</b><span>Презентации</span><b>✦</b><span>Упаковка</span><b>✦</b><span>Вёрстка книг</span><b>✦</b><span>Журналы</span><b>✦</b><span>Обложки</span><b>✦</b><span>Фирменный стиль</span><b>✦</b><span>Логотипы</span><b>✦</b><span>Авторские шрифты</span><b>✦</b><span>Плакаты</span><b>✦</b><span>Лендинги</span><b>✦</b><span>Интернет‑магазины</span><b>✦</b><span>Мобильные приложения</span><b>✦</b><span>Презентации</span><b>✦</b><span>Упаковка</span><b>✦</b></div></div>
 
@@ -379,11 +395,13 @@ main .blk{padding-inline:0}
   <p class="mono rv">( Контакты )</p>
   <h2 class="huge rv">Давайте сделаем крутой проект<span class=dot>?</span></h2>
   <p class="big rv">Расскажите о&nbsp;задаче в&nbsp;удобном мессенджере. Отвечу в&nbsp;течение дня и&nbsp;предложу, с&nbsp;чего начать.</p>
-  <div class="fbtn rv"><a class="btn light" href="https://t.me/numashka" target=_blank rel=noopener>Написать в Telegram <i>↗</i></a><button class="btn ghost light" id=copy data-v="mari.ignatova.05@inbox.ru">mari.ignatova.05@inbox.ru <i>⧉</i></button></div>
+  <div class="fbtn rv"><a class="btn light" href="https://t.me/numashka" target=_blank rel=noopener>Написать в Telegram <i>↗</i></a><a class="btn light" href="https://wa.me/79162269480" target=_blank rel=noopener>Написать в WhatsApp <i>↗</i></a><button class="btn ghost light" id=copy data-v="mari.ignatova.05@inbox.ru">mari.ignatova.05@inbox.ru <i>⧉</i></button></div>
   <dl class=frow>
    <div class=rv><dt>Telegram</dt><dd><a href="https://t.me/numashka" target=_blank rel=noopener>@numashka</a></dd></div>
+   <div class=rv><dt>WhatsApp</dt><dd><a href="https://wa.me/79162269480" target=_blank rel=noopener>+7 916 226‑94‑80</a></dd></div>
    <div class=rv><dt>Почта</dt><dd><a href="mailto:mari.ignatova.05@inbox.ru">mari.ignatova.05@inbox.ru</a></dd></div>
    <div class=rv><dt>Instagram</dt><dd><a href="https://instagram.com/nuyamashka" target=_blank rel=noopener>@nuyamashka</a></dd></div>
+   <div class=rv><dt>Pinterest</dt><dd><a href="https://pin.it/3boJqgMFl" target=_blank rel=noopener>Мои подборки</a></dd></div>
    <div class=rv><dt>Проекты</dt><dd><a href="https://hsedesign.ru/account/numashka" target=_blank rel=noopener>hsedesign.ru/numashka</a></dd></div>
   </dl>
  </div>

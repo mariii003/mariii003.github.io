@@ -249,3 +249,19 @@ figcaption{font:12px 'JetBrains Mono',monospace;text-transform:uppercase;color:v
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.split .w>span{transform:none}html{scroll-behavior:auto}}
 main .blk{padding-inline:0}
+/* hero cutout */
+.hr{display:block;min-height:560px}
+.panel{position:absolute;inset:16% 0 0 0;background:var(--acc);border-radius:32px;overflow:hidden;color:var(--cream);padding:28px}
+.pname{display:block;font-size:clamp(48px,6vw,104px);font-weight:500;letter-spacing:-.055em;line-height:.9;opacity:.16}
+.pmono{position:absolute;right:24px;bottom:22px;font:13px 'JetBrains Mono',monospace;text-transform:uppercase;color:var(--pow)}
+.cutw{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;clip-path:inset(-20% 0 0 0 round 0 0 32px 32px)}
+.cut{width:100%;height:auto;max-height:100%;object-fit:contain;object-position:bottom;filter:contrast(1.05);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.hr:not(.in) .cut{transform:translateY(8%)}
+.stk{position:absolute;z-index:2;padding:12px 18px;border-radius:40px;background:var(--cream);color:var(--acc);font-weight:500;font-size:clamp(14px,1.2vw,18px);box-shadow:0 12px 30px -12px rgba(40,10,10,.45);animation:float 6s ease-in-out infinite}
+.s1{left:-4%;top:30%;rotate:-8deg}.s2{right:-3%;top:44%;rotate:6deg;animation-delay:-2s;background:var(--ink);color:var(--cream)}.s3{left:6%;bottom:10%;rotate:4deg;animation-delay:-4s;background:var(--pow)}
+@media(max-width:1000px){.hr{height:auto;min-height:0;aspect-ratio:739/860}.s1{left:2%}.s2{right:2%}}
+.fbtn .btn.light+.btn.light{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px var(--cream)}
+.hr .cut{border-radius:0;object-fit:contain;height:auto;width:100%}
+.hr{align-self:end;min-height:0;height:auto;aspect-ratio:739/900;width:100%;max-height:calc(100svh - 140px);margin-left:auto}
+.panel{inset:26% 0 0 0}.pmono{display:none}
+@media(max-width:1000px){.hr{aspect-ratio:739/900;max-height:none}}

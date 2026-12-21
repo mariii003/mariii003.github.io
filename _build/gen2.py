@@ -40,7 +40,7 @@ home=f'''
   <div class=hmeta rv><div><span>Графический и издательский дизайнер</span><span>Москва · работаю удалённо</span></div>
   <div class=hbtn><a class=btn href="#contacts">Обсудить проект <i>→</i></a><a class="btn ghost" href="#works">Смотреть работы</a></div></div>
  </div>
- <div class=hr rv><div class=hp1>{im('me/hero.jpg','Мария Игнатова')}</div><div class=hp2>{im('me/night.jpg','Мария Игнатова')}</div><div class=hcap>@numashka</div></div>
+ <div class=hr rv><div class=panel><span class=pname>Мария<br>Игнатова</span><span class=pmono>[ дизайнер ]</span></div><div class=cutw><img class=cut src="img/me/cut_833c7df9.png" width=739 height=761 alt="Мария Игнатова"></div><span class="stk s1">Книги</span><span class="stk s2">Бренды</span><span class="stk s3">Интерфейсы</span></div>
 </section>
 <div class=mq aria-hidden=true><div class=mqi>{mq}{mq}</div></div>
 
@@ -92,11 +92,13 @@ final=f'''<section id=contacts class=final>
   <p class="mono rv">( Контакты )</p>
   <h2 class="huge rv">Давайте сделаем крутой проект<span class=dot>?</span></h2>
   <p class="big rv">Расскажите о&nbsp;задаче в&nbsp;удобном мессенджере. Отвечу в&nbsp;течение дня и&nbsp;предложу, с&nbsp;чего начать.</p>
-  <div class="fbtn rv"><a class="btn light" href="https://t.me/numashka" target=_blank rel=noopener>Написать в Telegram <i>↗</i></a><button class="btn ghost light" id=copy data-v="mari.ignatova.05@inbox.ru">mari.ignatova.05@inbox.ru <i>⧉</i></button></div>
+  <div class="fbtn rv"><a class="btn light" href="https://t.me/numashka" target=_blank rel=noopener>Написать в Telegram <i>↗</i></a><a class="btn light" href="https://wa.me/79162269480" target=_blank rel=noopener>Написать в WhatsApp <i>↗</i></a><button class="btn ghost light" id=copy data-v="mari.ignatova.05@inbox.ru">mari.ignatova.05@inbox.ru <i>⧉</i></button></div>
   <dl class=frow>
    <div class=rv><dt>Telegram</dt><dd><a href="https://t.me/numashka" target=_blank rel=noopener>@numashka</a></dd></div>
+   <div class=rv><dt>WhatsApp</dt><dd><a href="https://wa.me/79162269480" target=_blank rel=noopener>+7 916 226‑94‑80</a></dd></div>
    <div class=rv><dt>Почта</dt><dd><a href="mailto:mari.ignatova.05@inbox.ru">mari.ignatova.05@inbox.ru</a></dd></div>
    <div class=rv><dt>Instagram</dt><dd><a href="https://instagram.com/nuyamashka" target=_blank rel=noopener>@nuyamashka</a></dd></div>
+   <div class=rv><dt>Pinterest</dt><dd><a href="https://pin.it/3boJqgMFl" target=_blank rel=noopener>Мои подборки</a></dd></div>
    <div class=rv><dt>Проекты</dt><dd><a href="https://hsedesign.ru/account/numashka" target=_blank rel=noopener>hsedesign.ru/numashka</a></dd></div>
   </dl>
  </div>
@@ -115,9 +117,9 @@ doc=f'''<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..600&family=JetBrains+Mono:wght@400&display=swap" rel=stylesheet>
 <style>{css}</style></head><body>
 <header class=top><a href="#top" class=logo>ИГНАТОВА<span class=dot>.</span></a>
-<div class=tc><a href="https://t.me/numashka" target=_blank rel=noopener>Telegram</a><a href="mailto:mari.ignatova.05@inbox.ru">Почта</a></div>
+<div class=tc><a href="https://t.me/numashka" target=_blank rel=noopener>Telegram</a><a href="https://wa.me/79162269480" target=_blank rel=noopener>WhatsApp</a><a href="mailto:mari.ignatova.05@inbox.ru">Почта</a></div>
 <button class=mb id=mb aria-expanded=false aria-controls=menu>( Меню )</button></header>
-<nav class=menu id=menu hidden><a href="#works">Портфолио</a><a href="#about">Обо мне</a><a href="#prices">Услуги и цены</a><a href="#process">Процесс</a><a href="#contacts">Контакты</a><p class=mono>t.me/numashka · mari.ignatova.05@inbox.ru</p></nav>
+<nav class=menu id=menu hidden><a href="#works">Портфолио</a><a href="#about">Обо мне</a><a href="#prices">Услуги и цены</a><a href="#process">Процесс</a><a href="#contacts">Контакты</a><p class=mono>Telegram @numashka · WhatsApp +7 916 226‑94‑80 · mari.ignatova.05@inbox.ru</p></nav>
 <main>{home}</main>
 <div class=modal id=modal hidden role=dialog aria-modal=true aria-label="Кейс"><div class=mbar><button class=back id=back>← Вернуться назад</button><a class="btn sm" href="#contacts">Обсудить проект</a></div><div class=mscroll id=mscroll>{cases}</div></div>
 {final}
