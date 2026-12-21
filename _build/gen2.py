@@ -40,7 +40,7 @@ home=f'''
   <div class=hmeta rv><div><span>Графический и издательский дизайнер</span><span>Москва · работаю удалённо</span></div>
   <div class=hbtn><a class=btn href="#contacts">Обсудить проект <i>→</i></a><a class="btn ghost" href="#works">Смотреть работы</a></div></div>
  </div>
- <div class=hr rv><div class=panel><span class=pname>Мария<br>Игнатова</span><span class=pmono>[ дизайнер ]</span></div><div class=cutw><img class=cut src="img/me/cut_833c7df9.png" width=739 height=761 alt="Мария Игнатова"></div><span class="stk s1">Книги</span><span class="stk s2">Бренды</span><span class="stk s3">Интерфейсы</span></div>
+ <div class=hr rv><div class=panel><span class=pname>Мария<br>Игнатова</span><span class=pmono>[ дизайнер ]</span></div><div class=cutw><img class=cut src="img/me/cut_833c7df9.png" width=730 height=763 alt="Мария Игнатова"></div><span class="stk s1">Книги</span><span class="stk s2">Бренды</span><span class="stk s3">Интерфейсы</span></div>
 </section>
 <div class=mq aria-hidden=true><div class=mqi>{mq}{mq}</div></div>
 
