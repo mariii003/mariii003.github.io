@@ -1,4 +1,4 @@
-exec(open('/tmp/build/data.py').read())
+import os,sys; sys.path.insert(0,'/tmp/build'); exec(open(os.environ.get('DATA','/tmp/build/data.py')).read())
 LINKS={'krug':'https://deziiign.com/project/f3d5e7c409d44d79b035304bf5f376ed','efir':'https://deziiign.com/project/81c414607bcc461cb56836beb6cbcce1','posters':'https://deziiign.com/project/plakaty-d9b31f903bb24729a04cffde51563271','fest':'https://deziiign.com/project/37b85a954dda4e05acffe8ea4670b35c','shop':'https://deziiign.com/project/e8320e4318694efd990b97b2b82bc287','routes':'https://deziiign.com/project/8f5476ba29af4d50b287582c3418d3ec','kokon':'https://deziiign.com/project/d3d91fee8b414fe889e81dc9cfc255b8'}
 CAT={'krug':'pub','books':'pub','album':'pub','kokon':'brand','efir':'brand','logos':'brand','posters':'post','fest':'web','shop':'web','routes':'web'}
 TAGS={'krug':['Книга','246×240 мм','7БЦ'],'books':['Книги','Учебники','Аппарат книги'],'album':['Фотоальбом','Диплом','210×210 мм'],
@@ -127,4 +127,5 @@ doc=f'''<!DOCTYPE html>
 <div class=toast id=toast hidden>Почта скопирована</div>
 <div class=lb id=lb hidden><img alt=""><button aria-label="Закрыть">×</button></div>
 <script>{js}</script></body></html>'''
-open('/tmp/site/index.html','w').write(doc); print(len(doc))
+from nbsp import typo; doc=typo(doc)
+open(os.environ.get('OUT','/tmp/site/index.html'),'w').write(doc); print(len(doc))
