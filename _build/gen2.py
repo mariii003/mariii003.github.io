@@ -90,7 +90,7 @@ for i,s in enumerate(ORDER):
 final=f'''<section id=contacts class=final>
  <div class=fin>
   <p class="mono rv">( Контакты )</p>
-  <h2 class="huge one rv">Давайте сделаем крутой проект<span class=dot>?</span></h2>
+  <h2 class="huge one rv">Давайте сделаем проект<span class=dot>?</span></h2>
   <p class="big rv">Расскажите о&nbsp;задаче в&nbsp;удобном мессенджере. Отвечу в&nbsp;течение дня и&nbsp;предложу, с&nbsp;чего начать.</p>
   <div class="fbtn rv"><a class="btn light" href="https://t.me/numashka" target=_blank rel=noopener>Написать в Telegram <i>↗</i></a><a class="btn light" href="https://wa.me/79162269480" target=_blank rel=noopener>Написать в WhatsApp <i>↗</i></a><button class="btn ghost light" id=copy data-v="mari.ignatova.05@inbox.ru">mari.ignatova.05@inbox.ru <i>⧉</i></button></div>
   <dl class=frow>
