@@ -108,12 +108,16 @@ proj('posters','06','002','Плакаты','Плакаты','Клуб отдых
   text('English book club','Плакаты для читательского клуба магазина «Эфир», посвящённые «Унесённым ветром». Кинематографичные композиции и&nbsp;крупная типографика настраивают на&nbsp;разговор о&nbsp;большой любви.',tag='(c) Реклама мероприятия'),
   row(['posters/gw.jpg','posters/gw1.jpg'],None),row(['posters/gw2.jpg','posters/gw3.jpg'],'Афиша и три плаката')],year='2025')
 
-proj('logos','07','002','Логотипы','Логотипы','Три знака для разных характеров',
- 'Знак, палитра и&nbsp;проверка на&nbsp;носителях: студия йоги, цветочный магазин и&nbsp;бренд диетического питания.',
- [('Бренды','Mantra · Люби цветы · Баланс')],
- 'logos/flowers.jpg','logos/mantra_bags.jpg',
- ['<div class="cols c3 logos">'+''.join(f'<div><div class=tag>{t}</div><div class=lg>{im(lg)}</div><div class=sw>'+''.join(f'<i style="background:{c}"></i>' for c in cs)+f'<span>{" · ".join(cs)}</span></div></div>' for t,lg,cs in [('Mantra · студия йоги','logos/mantra.jpg',['#255734','#FFFFFF']),('Люби цветы · цветочный магазин','logos/flowers.jpg',['#E764A5','#587032','#FFBCBB']),('Баланс · диетическое питание','logos/balance.jpg',['#7CB8DB','#4E6E5D','#FFFFFF'])])+'</div>',
-  row(['logos/mantra_bags.jpg','logos/flowers_card.jpg','logos/flowers_sign.jpg']),row(['logos/balance_cover.jpg'],'Пакеты Mantra · карточки и вывеска «Люби цветы» · презентация франшизы «Баланс»')],year='2024–2025')
+def LG(items,n):
+    return f'<div class="cols c{n} logos lt">'+''.join(f'<div><div class=tag>{t}</div><div class=lg>{im(lg)}</div><div class=sw>'+''.join(f'<i style="background:{c}"></i>' for c in cs)+f'<span>{" · ".join(cs)}</span></div></div>' for t,lg,cs in items)+'</div>'
+proj('logos','07','002','Логотипы','Логотипы','Знаки для разных характеров',
+ 'Знак, палитра и&nbsp;проверка на&nbsp;носителях. Здесь собраны логотипы из&nbsp;моих брендов и&nbsp;продуктов: от&nbsp;бренда для сна в&nbsp;полёте и&nbsp;музыкального стиля до&nbsp;приложения и&nbsp;цветочного магазина.',
+ [('Бренды','К()КОН · Эфир · МоиМаршруты · Люби цветы · Формула памяти')],
+ 'logos/card_grid.jpg','logos/card_grid.jpg',
+ [LG([('К()КОН · бренд для сна в&nbsp;полёте','logos/t_kokon.jpg',['#4A2D64','#E9D9EA','#FBF4E4']),('Эфир · музыкальный фирменный стиль','logos/t_efir.jpg',['#0E0E0E','#F5F2EC']),('МоиМаршруты · приложение для прогулок','logos/t_mm.jpg',['#FF8A70','#6155F4','#FFF7F2'])],3),
+  LG([('Люби цветы · цветочный магазин','logos/t_flowers.jpg',['#E764A5','#587032','#FFBCBB']),('Формула памяти','logos/t_formula.jpg',['#631C2A','#AB1A17','#F7D4D6'])],2),
+  row(['kokon/pillow.jpg','efir/bag.jpg'],'Знаки на&nbsp;носителях: К()КОН и&nbsp;Эфир'),
+  row(['logos/flowers_card.jpg','logos/flowers_sign.jpg'],'Карточки и&nbsp;вывеска «Люби цветы»')],year='2024–2025')
 
 money=''.join(f'<div style="flex:{n};background:{bg};color:{fg}"><b>{v}%</b><span>{t}</span></div>' for v,t,n,bg,fg in [(60,'Прямая помощь приютам',6,'#2B2B2B','#fff'),(25,'Организация',3,'#C4D9C5','#111'),(10,'Образование',2,'#C4D9C5','#111'),(5,'Adopt',1.3,'#C4D9C5','#111')])
 proj('fest','08','002','Adopt · лендинг','Добро пожаловать в&nbsp;семью','Благотворительный фестиваль',
